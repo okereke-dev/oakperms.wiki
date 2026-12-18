@@ -6,7 +6,7 @@
 
 ---
 
-**OakPerms** is a zero-patch WebAssembly (`wasm32-wasip2`) permissions plugin for **Pumpkin** servers. Instead of piling every permission into one flat list, OakPerms organizes groups into clean **layers** (`progression`, `utility`, and `staff`) with cycle-safe weighted inheritance, dual contexts (`world` + `gamemode`), temporary expirations, and built-in audit tooling.
+**OakPerms** is a zero-patch WebAssembly (`wasm32-wasip3`) permissions plugin for **Pumpkin** servers. Instead of piling every permission into one flat list, OakPerms organizes groups into clean **layers** (`progression`, `utility`, and `staff`) with cycle-safe weighted inheritance, dual contexts (`world` + `gamemode`), temporary expirations, and built-in audit tooling.
 
 ## Where Should I Start?
 
@@ -21,7 +21,7 @@
 
 ## Key Concepts at a Glance
 
-- **Zero server patches:** runs on stock Pumpkin `0.2.2+26.3` via `PlayerPermissionCheckEvent`.
+- **Zero server patches:** runs on stock Pumpkin `0.3.0+26.4-26.70` via `PlayerPermissionCheckEvent`.
 - **Safe reloads:** `/perms reload` validates your TOML files completely before swapping live state—a typo never breaks your running server.
 - **Dynamic Tab-completion:** press `Tab` on any group, track, or metadata key to see live suggestions with layer and weight tooltips.
 - **Human-readable files:** groups and tracks live in clean TOML; player assignments are stored atomically in JSON.

@@ -4,8 +4,8 @@ Get OakPerms running on your Pumpkin server in a few minutes.
 
 ## Requirements
 
-- **Pumpkin:** `0.2.2+26.3` (or compatible `pumpkin-plugin-api`)
-- **If building from source:** Rust toolchain with the `wasm32-wasip2` target (`rustup target add wasm32-wasip2`)
+- **Pumpkin:** `0.3.0+26.4-26.70` (or compatible `pumpkin-plugin-api`)
+- **If building from source:** Rust toolchain with the `wasm32-wasip3` target (`rustup target add wasm32-wasip3`)
 
 ---
 
@@ -19,7 +19,7 @@ Get OakPerms running on your Pumpkin server in a few minutes.
    ```
    The compiled plugin is output to:
    ```text
-   target/wasm32-wasip2/release/oakperms.wasm
+   target/wasm32-wasip3/release/oakperms.wasm
    ```
 2. Copy `oakperms.wasm` into your Pumpkin server's `plugins/` folder.
 3. Start your Pumpkin server.
@@ -29,7 +29,7 @@ Get OakPerms running on your Pumpkin server in a few minutes.
 
 When loaded successfully, you will see:
 ```text
-OakPerms 0.2.0 loaded (layered groups, wildcards, world+gamemode contexts, diff, audit, verbose, IPC v1).
+OakPerms 0.2.1 loaded (layered groups, wildcards, world+gamemode contexts, diff, audit, verbose, IPC v1).
 ```
 
 ---
